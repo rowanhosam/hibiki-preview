@@ -1,0 +1,4 @@
+# Hibiki answers in a real person's voice, and their family hasn't agreed to it being
+# public. Search engines and crawlers: please stay away.
+User-agent: *
+Disallow: /
